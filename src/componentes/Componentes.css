@@ -1,0 +1,16 @@
+#titulo {
+    color: blue;
+    background-color: aliceblue;
+    border-radius: 15px;
+}
+
+#texto {
+    background-color: black;
+    color: aqua;
+    border-radius: 15px;
+}
+
+#foto {
+    width: 500px; height: 250px;
+    
+}
